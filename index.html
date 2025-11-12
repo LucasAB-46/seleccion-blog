@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vamos Argentina - Fan Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Solo para íconos de redes / menú -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header y Navbar Fija  Nosotros 
+    <header class="header">--> 
+        <nav class="navbar">
+            <div class="navbar-container">
+                <a href="#inicio" class="nav-logo">
+                    <!-- Logo local -->
+                    <img src="img/logoooooooo.jpg" alt="Escudo de la AFA">
+                    Vamos Argentina
+                </a>
+
+                <!-- Botón de Menú Hamburguesa (móvil) ia--> 
+                <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Menú Principal ia--> 
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#clientes" class="nav-link">Sponsors</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal + Sidebar -->
+    <div class="container-wrapper">
+        
+        <!-- Contenido Principal -->
+        <main class="main-content" id="inicio">
+
+            <!-- Carrusel Nosotros--> 
+            <section class="carousel-section">
+                <div class="carousel-container" id="carousel">
+                    <!-- Slides con tus imágenes -->
+                    <div class="slide active">
+                        <img src="./img/img campeones.jpg" alt="Selección Argentina levantando la Copa del Mundo 2022">
+                        <div class="slide-caption">Campeones del Mundo 2022</div>
+                    </div>
+                    <div class="slide">
+                        <img src="./img/messi papaa.jpg" alt="Formación de la Selección Argentina antes de un partido">
+                        <div class="slide-caption">Messi levantando su gran amor</div>
+                    </div>
+                    <div class="slide">
+                        <img src="./img/penalesssss.avif" alt="Lionel Messi celebrando con la Selección Argentina">
+                        <div class="slide-caption">La seleccion argentina luego de consagrarse campeones</div>
+                    </div>
+
+                    <!-- Controles -->
+                    <button class="carousel-control prev" id="prevBtn" aria-label="Slide anterior">&#10094;</button>
+                    <button class="carousel-control next" id="nextBtn" aria-label="Siguiente slide">&#10095;</button>
+                </div>
+            </section>
+
+            <!-- Acerca de Nosotros. Nosotros --> 
+            <section id="nosotros" class="content-section">
+                <h2>Acerca de Nosotros</h2>
+                <p>
+                    Somos un grupo de estudiantes de Programación y fanáticos de la Selección Argentina.
+                    Esta landing fue creada como trabajo práctico para la facultad, combinando código y pasión por el fútbol.
+                </p>
+                <ul>
+                    <li>Pablo Boo – Rol: Fotografo</li>
+                    <li>Lucas Bejarano – Rol: Ayudante de campo</li>
+                    <li>Federico Boo – Rol: Manager</li>
+                    
+                </ul>
+            </section>
+
+            <!-- Nuestros Clientes / Sponsors  Nosotros  --> 
+            <section id="clientes" class="content-section">
+                <h2>Nuestros “Clientes” (Sponsors)</h2>
+                <p>La Selección se apoya en el aliento de la gente y en grandes marcas que acompañan el proyecto.</p>
+                <div class="clients-grid">
+                    <div class="client-logo">
+                        <img src="./img/adidas.png"
+                             alt="La mejor indumentaria, esta aca">
+                    </div>
+                    <div class="client-logo">
+                        <img src="./img/betwarrirorrr.png"
+                             alt="Tu mejor apuesta, esta aca">
+                    </div>
+                    <div class="client-logo">
+                        <img src="./img/fetnett.jpg"
+                             alt="Tu mejor trago, esta aca">
+                    </div>
+                    <div class="client-logo">
+                        <img src="./img/tyc sport.jpg"
+                             alt="Sponsor oficial de la seleccion Argentina ">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contacto    Nosotros  --> 
+            <section id="contacto" class="content-section">
+                <h2>Contacto</h2>
+                <p>Dejanos tu mensaje y tu aliento para la Selección.</p>
+                <form class="contact-form">
+                    <div>
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="message">Mensaje:</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                </form>
+            </section>
+
+        </main>
+
+        <!-- Sidebar (visible en desktop)    ia --> 
+        <aside class="sidebar" id="sidebar">
+            <h3>Próximos Partidos</h3>
+            <ul class="sidebar-links">
+                <li><a href="#">Argentina vs. Chile</a></li>
+                <li><a href="#">Argentina vs. Bolivia</a></li>
+                <li><a href="#">Argentina vs. Paraguay</a></li>
+            </ul>
+            <h3>Jugador destacado</h3>
+            <img src="./img/el 10 pa.jpg"
+                 alt=""
+                 class="sidebar-image">
+            <p class="sidebar-text">“Diego Armando Maradona, el segundo mejor jugador de la historia detrás de Lionel Andrés Messi, fue mucho más que un futbolista: fue un símbolo de pasión, rebeldía y talento puro. Con su zurda mágica llevó a la Selección Argentina a conquistar el Mundial de 1986, dejando una huella eterna en la historia del fútbol y en el corazón de los hinchas.”.</p>
+        </aside>
+
+    </div>
+
+    <!-- Footer    ia --> 
+    <footer class="footer">
+        <p>&copy; 2024 Equipo de Programación – Fan page no oficial de la Selección Argentina.</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
